@@ -1,1 +1,1 @@
-Test
+To learn more please join our [Discord ](https://discord.gg/HnRv39m)Server
