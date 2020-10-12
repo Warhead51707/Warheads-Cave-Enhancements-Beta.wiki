@@ -1,1 +1,1 @@
-Welcome to the Warheads-Cave-Enhancements-Beta wiki! Here you will learn all the things you need about Warheads Cave Enhancements Addon for Minecraft Bedrock Edition!
+Welcome to the Warheads-Cave-Enhancements-Beta wiki! Here you will learn all the things you need about Warheads Cave Enhancements Addon for Minecraft Bedrock Edition! Before we get started lets talk about what is this addon all about?![](https://imgur.com/9Z8QAU1)
