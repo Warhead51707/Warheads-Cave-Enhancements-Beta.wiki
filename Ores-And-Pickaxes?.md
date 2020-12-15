@@ -86,4 +86,6 @@ Also, there are 9 new pickaxes added to the game this includes:
 8. Kyanite Pickaxe
 9. Void Stone Pickaxe
 
+![](https://cdn.discordapp.com/attachments/760199892500217868/784954808771543040/Minecraft_12_5_2020_6_33_00_PM.png)
+
 This concludes the Ores And Pickaxes Section of the Wiki.
